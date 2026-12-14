@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — CricCue Publisher</title>
+  <style>
+    :root { --green: #18372E; --ivory: #F8F4EA; --gold: #D1AA65; --champagne: #DFC49A; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--ivory); color: #1a2421; line-height: 1.65; }
+    header { background: var(--green); color: var(--ivory); padding: 32px 24px; border-bottom: 3px solid var(--gold); }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 32px 24px 64px; }
+    header .wrap { padding: 0; }
+    h1 { font-family: Georgia, serif; margin: 0 0 6px; }
+    h2 { color: var(--green); margin-top: 28px; }
+    a { color: var(--green); }
+    header a { color: var(--champagne); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Privacy Policy — CricCue Publisher</h1>
+      <p style="margin:0;color:#DFC49A;">Effective Date: December 14, 2026 &middot; <a href="./">Back to CricCue</a></p>
+    </div>
+  </header>
+  <main class="wrap">
+    <h2>1. Overview &amp; Scope</h2>
+    <p>CricCue Publisher is a private, single-owner publishing and analytics application used solely by the owner of the <strong>CricCue</strong> media brand to schedule and publish original cricket videos and view account analytics across YouTube, Instagram, and Facebook. It does not offer public user registration and does not collect personal data from third-party visitors.</p>
+
+    <h2>2. Data Accessed via Google &amp; YouTube API Services</h2>
+    <p>When authorized by the channel owner via Google OAuth 2.0, CricCue Publisher accesses only the minimum YouTube Data API v3 scopes required for its functionality:</p>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/youtube.upload</code> — solely to upload the owner's own original short-form videos and custom thumbnails to the owner's CricCue YouTube channel.</li>
+      <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — solely to read channel subscriber counts, view counts, and recent video statistics for the owner's internal analytics dashboard.</li>
+    </ul>
+    <p>CricCue Publisher's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>3. Data Accessed via Meta (Instagram &amp; Facebook) APIs</h2>
+    <p>When authorized by the account owner, CricCue Publisher uses the official Meta Graph API to publish Reels to the owner's Instagram Business/Creator account and linked Facebook Page, and to display aggregated media insights (views, reach, likes, comments, shares, saves) on the owner's local dashboard.</p>
+
+    <h2>4. Storage, Retention &amp; Deletion</h2>
+    <ul>
+      <li>OAuth credentials and tokens are stored privately in local environment configuration and encrypted repository secrets accessible only to the CricCue owner.</li>
+      <li>Staged video and cover files are stored temporarily in private object storage strictly until scheduled publication succeeds, then immediately deleted (with an automatic 14-day expiration rule).</li>
+      <li>No user data is sold, rented, or shared with third-party advertisers or data brokers.</li>
+      <li>You may revoke Google API access at any time via <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">Google Security Settings</a> and delete local cached analytics files at any time.</li>
+    </ul>
+
+    <h2>5. Third-Party Policies</h2>
+    <p>By using YouTube API Services, this application also references the <a href="https://www.youtube.com/t/terms" rel="noopener noreferrer">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+
+    <h2>6. Contact</h2>
+    <p>For any privacy or data deletion inquiries regarding CricCue Publisher, contact the CricCue owner at <a href="mailto:sourav.chandhqk@gmail.com">sourav.chandhqk@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
